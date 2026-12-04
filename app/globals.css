@@ -57,7 +57,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-padding-block-start: 20px; }
-body { margin: 0; background: var(--background); color: var(--foreground); font-family: 'Vazirmatn Variable', Tahoma, sans-serif; }
+body { margin: 0; min-block-size: 100dvh; display: flex; flex-direction: column; background: var(--background); color: var(--foreground); font-family: 'Vazirmatn Variable', Tahoma, sans-serif; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
 a { color: inherit; }
@@ -215,7 +215,7 @@ input::placeholder { color: var(--muted); opacity: 1; }
 .genre-card span { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; }
 .genre-card:hover span { text-decoration: underline; }
 
-.site-footer { border-block-start: 1px solid var(--line); background: var(--surface); }
+.site-footer { margin-block-start: auto; border-block-start: 1px solid var(--line); background: var(--surface); }
 .footer-content { padding-block: 36px 14px; }
 .footer-main { display: flex; justify-content: space-between; align-items: start; gap: 20px; }
 .footer-main nav { display: flex; flex-wrap: wrap; gap: 12px 24px; }

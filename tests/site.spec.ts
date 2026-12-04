@@ -56,6 +56,24 @@ test('home, search filtering, empty results and the server credential boundary',
   expect(requests.some((entry: { path: string; params: { query?: string } }) => entry.path.startsWith('search/') && !entry.params.query?.trim())).toBe(false);
 });
 
+test('the footer fills the remaining viewport on short pages and follows long content', async ({ page }) => {
+  const footer = page.getByRole('contentinfo');
+
+  for (const viewport of [{ width: 1440, height: 893 }, { width: 430, height: 932 }]) {
+    await page.setViewportSize(viewport);
+    await page.goto('/search');
+    await expect.poll(() => footer.evaluate(element =>
+      Math.abs(document.documentElement.clientHeight - element.getBoundingClientRect().bottom),
+    )).toBeLessThan(1);
+  }
+
+  await page.goto('/');
+  await expect(page.locator('#popular-movies')).toBeVisible();
+  await expect.poll(() => footer.evaluate(element =>
+    element.getBoundingClientRect().top - document.documentElement.clientHeight,
+  )).toBeGreaterThan(0);
+});
+
 test('Discover combines filters, retains the cursor, resets and rejects reversed years', async ({ page, request }) => {
   await page.goto('/discover?type=all&genre=action&from=2024&to=2024&score=7&language=en&sort=rating');
   const cards = page.locator('.results-grid a');
