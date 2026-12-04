@@ -1,0 +1,39 @@
+.viewport {
+  container-type: inline-size;
+  display: flex;
+  min-inline-size: 0;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.viewport[data-loop] {
+  mask-image: linear-gradient(to right, transparent, #000 1.8%, #000 98.2%, transparent);
+}
+
+.cards {
+  display: flex;
+  flex: none;
+  gap: var(--card-gap);
+  margin: 0;
+  padding: 3px 0 10px;
+  list-style: none;
+}
+
+.viewport[data-loop] .cards { padding-inline-end: var(--card-gap); }
+.cards > li { flex: 0 0 calc((100cqw - 4 * var(--card-gap)) / 5); inline-size: calc((100cqw - 4 * var(--card-gap)) / 5); }
+.cards :global(.poster) img { transition: transform .3s ease, filter .3s ease; }
+.cards a:hover :global(.poster) img { transform: scale(1.045); filter: brightness(1.08); }
+
+@media (max-width: 950px) {
+  .cards > li { flex-basis: calc((100cqw - 3 * var(--card-gap)) / 4); inline-size: calc((100cqw - 3 * var(--card-gap)) / 4); }
+}
+
+@media (max-width: 640px) {
+  .cards > li { flex-basis: clamp(104px, 28vw, 148px); inline-size: clamp(104px, 28vw, 148px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards :global(.poster) img { transition: none; }
+  .cards a:hover :global(.poster) img { transform: none; }
+}

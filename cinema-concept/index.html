@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-type="software" data-radius="soft" data-buttons="solid" data-motion="quiet">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#141411">
+  <meta name="description" content="فیلم و سریال بعدی‌ات را در سینماسیتی پیدا کن.">
+  <meta property="og:title" content="سینماسیتی | فیلم بعدی">
+  <meta property="og:description" content="گزیده‌ای از فیلم‌ها و سریال‌های سینماسیتی">
+  <meta property="og:image" content="assets/dune.jpg">
+  <title>سینماسیتی | فیلم بعدی</title>
+  <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/motion/motion.css">
+  <script defer src="assets/motion.js"></script>
+  <script defer src="app.js"></script>
+  <script type="module" src="assets/moments/moments.js"></script>
+</head>
+<body>
+  <header class="nav masthead wrap">
+    <a class="skip" href="#main">رفتن به محتوا</a>
+    <a class="brand" href="./"><span class="projection" aria-hidden="true">◩</span> سینماسیتی</a>
+    <nav aria-label="ناوبری اصلی"><a href="#discover">کشف آثار</a><a href="http://127.0.0.1:3033/search">جست‌وجو <span aria-hidden="true">↖</span></a></nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title" data-enter>
+      <div class="wrap hero-layout">
+        <div class="story hero-text">
+          <h1 id="page-title">فیلم و سریال<br>برای امشب</h1>
+          <p>از میان آثار ترند انتخاب کن، تریلر ببین و فیلم بعدی‌ات را پیدا کن.</p>
+          <a class="button primary" href="#discover">کشف آثار <span aria-hidden="true">↓</span></a>
+          <div class="selection">
+            <div class="eyebrow">گزیدهٔ سینماسیتی</div>
+            <div role="tablist" aria-label="انتخاب اثر شاخص" class="tabs">
+              <button type="button" id="choose-dune" role="tab" aria-selected="true" aria-controls="featured" data-film="0"><bdi>01</bdi> تل ماسه</button>
+              <button type="button" id="choose-trinity" role="tab" aria-selected="false" aria-controls="featured" tabindex="-1" data-film="1"><bdi>02</bdi> <bdi>Trinity</bdi></button>
+              <button type="button" id="choose-whale" role="tab" aria-selected="false" aria-controls="featured" tabindex="-1" data-film="2"><bdi>03</bdi> سقوط نهنگ</button>
+            </div>
+          </div>
+        </div>
+        <div id="featured" class="feature" role="tabpanel" aria-labelledby="choose-dune" tabindex="0">
+          <img id="feature-image" src="assets/dune.jpg" alt="" width="1280" height="720" fetchpriority="high">
+          <div class="feature-content">
+            <div>
+              <p id="feature-meta">فیلم · ۲۰۲۶</p>
+              <a id="feature-title" href="http://127.0.0.1:3033/movie/1170608" dir="auto">تل ماسه: قسمت سوم</a>
+            </div>
+            <a id="watch" class="button watch" href="https://www.youtube.com/watch?v=uJqaGLmZpGo" target="_blank" rel="noreferrer"><span aria-hidden="true">▶</span> تریلر</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="discover" class="catalog" aria-labelledby="discover-title" data-moment="giant-type-pass" data-moment-opts='{"image":"/assets/avengers.jpg","travel":32,"focusY":30}'>
+      <div class="wrap">
+        <div class="catalog-head">
+          <h2 id="discover-title" class="mo-gt__type">ترند امروز</h2>
+          <form action="http://127.0.0.1:3033/search" role="search">
+            <label for="query">جست‌وجوی فیلم و سریال</label>
+            <div class="search-row"><input id="query" name="q" type="search" required placeholder="نام فیلم یا سریال" dir="auto"><button class="button primary" type="submit">جست‌وجو</button></div>
+          </form>
+        </div>
+        <div class="posters">
+          <a href="http://127.0.0.1:3033/movie/1003596" aria-label="جزئیات انتقام‌جویان: روز نابودی"><img src="assets/poster-avengers.jpg" alt="پوستر انتقام‌جویان: روز نابودی" width="342" height="513" loading="lazy"></a>
+          <a href="http://127.0.0.1:3033/tv/294607" aria-label="جزئیات Trinity"><img src="assets/poster-trinity.jpg" alt="پوستر Trinity" width="342" height="513" loading="lazy"></a>
+          <a href="http://127.0.0.1:3033/movie/1255833" aria-label="جزئیات سقوط نهنگ"><img src="assets/poster-whale.jpg" alt="پوستر سقوط نهنگ" width="342" height="513" loading="lazy"></a>
+          <a href="http://127.0.0.1:3033/movie/1170608" aria-label="جزئیات تل ماسه: قسمت سوم"><img src="assets/poster-dune.jpg" alt="پوستر تل ماسه: قسمت سوم" width="342" height="513" loading="lazy"></a>
+          <a href="http://127.0.0.1:3033/tv/130853" aria-label="جزئیات میمون بد"><img src="assets/poster-bad-monkey.jpg" alt="پوستر میمون بد" width="342" height="513" loading="lazy"></a>
+          <a href="http://127.0.0.1:3033/movie/969681" aria-label="جزئیات مرد عنکبوتی: روز کاملاً جدید"><img src="assets/poster-spider.jpg" alt="پوستر مرد عنکبوتی: روز کاملاً جدید" width="342" height="513" loading="lazy"></a>
+        </div>
+        <a class="browse" href="http://127.0.0.1:3033/discover">همهٔ آثار <span aria-hidden="true">↖</span></a>
+        <footer class="closing"><small dir="ltr">This product uses the TMDB API but is not endorsed or certified by TMDB.</small></footer>
+      </div>
+    </section>
+  </main>
+  <dialog aria-labelledby="trailer-name">
+    <form method="dialog"><h2 id="trailer-name">تماشای تریلر</h2><button class="button" type="submit">بستن</button></form>
+    <div class="player"></div>
+    <a class="browse" id="youtube" target="_blank" rel="noreferrer">تماشا در YouTube ↖</a>
+  </dialog>
+</body>
+</html>
